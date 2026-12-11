@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="720" viewBox="0 0 640 720" xml:space="preserve">
+<style>
+  text { font-family: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Consolas, monospace; font-size: 14px; fill: #4a3a2c; }
+  .frame { fill: #f7f1e8; stroke: #ddd0bd; }
+  .tabbar { fill: #efe6d9; }
+  .tab { fill: #f7f1e8; }
+  .sep { fill: #ddd0bd; }
+  .al { fill: #f0e8dc; }
+  .tabtxt { font-size: 12px; fill: #4a3a2c; }
+  .tabmuted { font-size: 12px; fill: #7a6855; }
+  .ln { fill: #b8a994; }
+  .aln { fill: #4a3a2c; }
+  .k { fill: #9c5a28; }
+  .t { fill: #3d7564; }
+  .f { fill: #84651a; }
+  .a { fill: #84651a; }
+  .s { fill: #5f6e2e; }
+  .e { fill: #3d7564; }
+  .n { fill: #a04d6a; }
+  .p { fill: #7a6855; }
+  .pr { fill: #2a2018; }
+  .sp { fill: #9c5a28; font-style: italic; }
+  .c { fill: #857461; font-style: italic; }
+  .d { fill: #786754; font-style: italic; }
+</style>
+<defs><clipPath id="r"><rect width="640" height="720" rx="10"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect class="frame" x="0.5" y="0.5" width="639" height="719" rx="10"/>
+<rect class="tabbar" x="0" y="0" width="640" height="36"/>
+<rect class="tab" x="0" y="0" width="96" height="36"/>
+<rect class="sep" x="96" y="0" width="1" height="36"/>
+<rect class="sep" x="97" y="35" width="543" height="1"/>
+<text class="tabtxt" x="20" y="22">foo.rs</text>
+<text class="tabmuted" x="116" y="22">bar.rs</text>
+<rect class="al" x="0" y="448" width="640" height="20"/>
+<text class="ln" x="44" y="63" text-anchor="end">1</text>
+<text class="ln" x="44" y="83" text-anchor="end">2</text>
+<text class="ln" x="44" y="103" text-anchor="end">3</text>
+<text class="ln" x="44" y="123" text-anchor="end">4</text>
+<text class="ln" x="44" y="143" text-anchor="end">5</text>
+<text class="ln" x="44" y="163" text-anchor="end">6</text>
+<text class="ln" x="44" y="183" text-anchor="end">7</text>
+<text class="ln" x="44" y="203" text-anchor="end">8</text>
+<text class="ln" x="44" y="223" text-anchor="end">9</text>
+<text class="ln" x="44" y="243" text-anchor="end">10</text>
+<text class="ln" x="44" y="263" text-anchor="end">11</text>
+<text class="ln" x="44" y="283" text-anchor="end">12</text>
+<text class="ln" x="44" y="303" text-anchor="end">13</text>
+<text class="ln" x="44" y="323" text-anchor="end">14</text>
+<text class="ln" x="44" y="343" text-anchor="end">15</text>
+<text class="ln" x="44" y="363" text-anchor="end">16</text>
+<text class="ln" x="44" y="383" text-anchor="end">17</text>
+<text class="ln" x="44" y="403" text-anchor="end">18</text>
+<text class="ln" x="44" y="423" text-anchor="end">19</text>
+<text class="ln" x="44" y="443" text-anchor="end">20</text>
+<text class="aln" x="44" y="463" text-anchor="end">21</text>
+<text class="ln" x="44" y="483" text-anchor="end">22</text>
+<text class="ln" x="44" y="503" text-anchor="end">23</text>
+<text class="ln" x="44" y="523" text-anchor="end">24</text>
+<text class="ln" x="44" y="543" text-anchor="end">25</text>
+<text class="ln" x="44" y="563" text-anchor="end">26</text>
+<text class="ln" x="44" y="583" text-anchor="end">27</text>
+<text class="ln" x="44" y="603" text-anchor="end">28</text>
+<text class="ln" x="44" y="623" text-anchor="end">29</text>
+<text class="ln" x="44" y="643" text-anchor="end">30</text>
+<text class="ln" x="44" y="663" text-anchor="end">31</text>
+<text class="ln" x="44" y="683" text-anchor="end">32</text>
+<text class="ln" x="44" y="703" text-anchor="end">33</text>
+<text x="64" y="63"><tspan class="k">use</tspan> std<tspan class="p">::</tspan>collections<tspan class="p">::</tspan><tspan class="t">HashMap</tspan><tspan class="p">;</tspan></text>
+<text x="64" y="103"><tspan class="k">const</tspan> <tspan class="n">MAX_BAR</tspan><tspan class="p">:</tspan> <tspan class="t">u32</tspan> <tspan class="p">=</tspan> <tspan class="n">42</tspan><tspan class="p">;</tspan></text>
+<text x="64" y="143"><tspan class="d">/// A tiny foo that may hold a bar.</tspan></text>
+<text x="64" y="163"><tspan class="a">#[derive(Debug, Clone)]</tspan></text>
+<text x="64" y="183"><tspan class="k">pub</tspan> <tspan class="k">struct</tspan> <tspan class="t">Foo</tspan><tspan class="p">&lt;</tspan>'a<tspan class="p">&gt;</tspan> <tspan class="p">{</tspan></text>
+<text x="64" y="203">    <tspan class="pr">name</tspan><tspan class="p">:</tspan> <tspan class="p">&amp;</tspan>'a <tspan class="t">str</tspan><tspan class="p">,</tspan></text>
+<text x="64" y="223">    <tspan class="pr">bar</tspan><tspan class="p">:</tspan> <tspan class="t">Option</tspan><tspan class="p">&lt;</tspan><tspan class="t">u32</tspan><tspan class="p">&gt;,</tspan></text>
+<text x="64" y="243"><tspan class="p">}</tspan></text>
+<text x="64" y="283"><tspan class="k">pub</tspan> <tspan class="k">enum</tspan> <tspan class="t">Bar</tspan> <tspan class="p">{</tspan> <tspan class="t">Empty</tspan><tspan class="p">,</tspan> <tspan class="t">Full</tspan><tspan class="p">(</tspan><tspan class="t">u32</tspan><tspan class="p">)</tspan> <tspan class="p">}</tspan></text>
+<text x="64" y="323"><tspan class="k">impl</tspan><tspan class="p">&lt;</tspan>'a<tspan class="p">&gt;</tspan> <tspan class="t">Foo</tspan><tspan class="p">&lt;</tspan>'a<tspan class="p">&gt;</tspan> <tspan class="p">{</tspan></text>
+<text x="64" y="343">    <tspan class="k">pub</tspan> <tspan class="k">fn</tspan> <tspan class="f">new</tspan><tspan class="p">(</tspan>name<tspan class="p">:</tspan> <tspan class="p">&amp;</tspan>'a <tspan class="t">str</tspan><tspan class="p">)</tspan> <tspan class="p">-&gt;</tspan> <tspan class="t">Self</tspan> <tspan class="p">{</tspan></text>
+<text x="64" y="363">        <tspan class="t">Self</tspan> <tspan class="p">{</tspan> <tspan class="pr">name</tspan><tspan class="p">,</tspan> <tspan class="pr">bar</tspan><tspan class="p">:</tspan> <tspan class="t">Some</tspan><tspan class="p">(</tspan><tspan class="n">MAX_BAR</tspan><tspan class="p">)</tspan> <tspan class="p">}</tspan></text>
+<text x="64" y="383">    <tspan class="p">}</tspan></text>
+<text x="64" y="423">    <tspan class="c">// no bar, no party</tspan></text>
+<text x="64" y="443">    <tspan class="k">pub</tspan> <tspan class="k">fn</tspan> <tspan class="f">bar</tspan><tspan class="p">(&amp;</tspan><tspan class="sp">self</tspan><tspan class="p">)</tspan> <tspan class="p">-&gt;</tspan> <tspan class="t">Bar</tspan> <tspan class="p">{</tspan></text>
+<text x="64" y="463">        <tspan class="k">match</tspan> <tspan class="sp">self</tspan><tspan class="p">.</tspan><tspan class="pr">bar</tspan> <tspan class="p">{</tspan></text>
+<text x="64" y="483">            <tspan class="t">Some</tspan><tspan class="p">(</tspan>n<tspan class="p">)</tspan> <tspan class="k">if</tspan> n <tspan class="p">&gt;</tspan> <tspan class="n">0</tspan> <tspan class="p">=&gt;</tspan> <tspan class="t">Bar</tspan><tspan class="p">::</tspan><tspan class="t">Full</tspan><tspan class="p">(</tspan>n<tspan class="p">),</tspan></text>
+<text x="64" y="503">            _ <tspan class="p">=&gt;</tspan> <tspan class="t">Bar</tspan><tspan class="p">::</tspan><tspan class="t">Empty</tspan><tspan class="p">,</tspan></text>
+<text x="64" y="523">        <tspan class="p">}</tspan></text>
+<text x="64" y="543">    <tspan class="p">}</tspan></text>
+<text x="64" y="563"><tspan class="p">}</tspan></text>
+<text x="64" y="603"><tspan class="k">fn</tspan> <tspan class="f">main</tspan><tspan class="p">()</tspan> <tspan class="p">{</tspan></text>
+<text x="64" y="623">    <tspan class="k">let</tspan> <tspan class="k">mut</tspan> foos<tspan class="p">:</tspan> <tspan class="t">HashMap</tspan><tspan class="p">&lt;&amp;</tspan><tspan class="t">str</tspan><tspan class="p">,</tspan> <tspan class="t">Foo</tspan><tspan class="p">&gt;</tspan> <tspan class="p">=</tspan> <tspan class="t">HashMap</tspan><tspan class="p">::</tspan><tspan class="f">new</tspan><tspan class="p">();</tspan></text>
+<text x="64" y="643">    foos<tspan class="p">.</tspan><tspan class="f">insert</tspan><tspan class="p">(</tspan><tspan class="s">"foo"</tspan><tspan class="p">,</tspan> <tspan class="t">Foo</tspan><tspan class="p">::</tspan><tspan class="f">new</tspan><tspan class="p">(</tspan><tspan class="s">"foo"</tspan><tspan class="p">));</tspan></text>
+<text x="64" y="663">    <tspan class="k">let</tspan> has_bar <tspan class="p">=</tspan> foos<tspan class="p">.</tspan><tspan class="f">contains_key</tspan><tspan class="p">(</tspan><tspan class="s">"bar"</tspan><tspan class="p">);</tspan></text>
+<text x="64" y="683">    <tspan class="f">println!</tspan><tspan class="p">(</tspan><tspan class="s">"foo={:?} bar={has_bar}</tspan><tspan class="e">\n</tspan><tspan class="s">"</tspan><tspan class="p">,</tspan> foos<tspan class="p">.</tspan><tspan class="f">get</tspan><tspan class="p">(</tspan><tspan class="s">"foo"</tspan><tspan class="p">));</tspan></text>
+<text x="64" y="703"><tspan class="p">}</tspan></text>
+</g>
+</svg>

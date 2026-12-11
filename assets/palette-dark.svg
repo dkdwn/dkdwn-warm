@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="220" viewBox="0 0 620 220">
+<style>
+  text { font-family: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Consolas, monospace; }
+  .name { font-size: 12px; fill: #d2c1aa; }
+  .hex { font-size: 11px; fill: #a8967f; }
+  .sw { stroke: #2f241b; }
+</style>
+<rect x="0.5" y="0.5" width="619" height="219" rx="10" fill="#1e1712" stroke="#2f241b"/>
+<rect class="sw" x="20" y="20" width="86" height="44" rx="6" fill="#17130f"/>
+<text class="name" x="20" y="82">Editor</text><text class="hex" x="20" y="98">#17130f</text>
+<rect class="sw" x="118" y="20" width="86" height="44" rx="6" fill="#1e1712"/>
+<text class="name" x="118" y="82">Panel</text><text class="hex" x="118" y="98">#1e1712</text>
+<rect class="sw" x="216" y="20" width="86" height="44" rx="6" fill="#2f241b"/>
+<text class="name" x="216" y="82">Border</text><text class="hex" x="216" y="98">#2f241b</text>
+<rect class="sw" x="314" y="20" width="86" height="44" rx="6" fill="#a8967f"/>
+<text class="name" x="314" y="82">Muted</text><text class="hex" x="314" y="98">#a8967f</text>
+<rect class="sw" x="412" y="20" width="86" height="44" rx="6" fill="#d2c1aa"/>
+<text class="name" x="412" y="82">Text</text><text class="hex" x="412" y="98">#d2c1aa</text>
+<rect class="sw" x="510" y="20" width="86" height="44" rx="6" fill="#f1e7d8"/>
+<text class="name" x="510" y="82">Bright</text><text class="hex" x="510" y="98">#f1e7d8</text>
+<rect class="sw" x="20" y="118" width="86" height="44" rx="6" fill="#e3a06e"/>
+<text class="name" x="20" y="180">Ember</text><text class="hex" x="20" y="196">#e3a06e</text>
+<rect class="sw" x="118" y="118" width="86" height="44" rx="6" fill="#e6c384"/>
+<text class="name" x="118" y="180">Sand</text><text class="hex" x="118" y="196">#e6c384</text>
+<rect class="sw" x="216" y="118" width="86" height="44" rx="6" fill="#a9b87c"/>
+<text class="name" x="216" y="180">Olive</text><text class="hex" x="216" y="196">#a9b87c</text>
+<rect class="sw" x="314" y="118" width="86" height="44" rx="6" fill="#8fb8a8"/>
+<text class="name" x="314" y="180">Sage</text><text class="hex" x="314" y="196">#8fb8a8</text>
+<rect class="sw" x="412" y="118" width="86" height="44" rx="6" fill="#cf9fb0"/>
+<text class="name" x="412" y="180">Rose</text><text class="hex" x="412" y="196">#cf9fb0</text>
+<rect class="sw" x="510" y="118" width="86" height="44" rx="6" fill="#e9866a"/>
+<text class="name" x="510" y="180">Clay</text><text class="hex" x="510" y="196">#e9866a</text>
+</svg>
