@@ -1,0 +1,7 @@
+id = "dkdwn-warm"
+name = "Dkdwn Warm"
+version = "0.1.0"
+schema_version = 1
+authors = ["DankDown10256 (Lucas)"]
+description = "A warm, low-glare dark theme built for smooth developer workflow and reading"
+repository = "https://github.com/dkdwn/dkdwn-warm"
